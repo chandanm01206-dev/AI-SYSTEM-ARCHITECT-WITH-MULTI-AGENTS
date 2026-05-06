@@ -200,7 +200,7 @@ Only the rich GPT explanations require the API key.
 | Backend | Python, FastAPI, Uvicorn |
 | Parsing | Python `ast` module + regex |
 | Graph | NetworkX |
-| AI | OpenAI GPT-4o mini |
+| AI |Gemini 2.5 flash  |
 | Frontend | React 18, Vite |
 | Styling | TailwindCSS 3 (dark theme) |
 | Visualization | D3.js v7 |
